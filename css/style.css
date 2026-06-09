@@ -1,7 +1,7 @@
 #Geral{
     width: 600px;
     min-height: 800px;
-    background-color: aqua;
+    background-color: rgb(255, 0, 0);
     margin: 20px auto;
     padding: 20px;
 }
@@ -9,6 +9,18 @@
 h3{
    text-align: center;
    text-transform: uppercase;
-   color: aqua;
+   color: rgb(157, 195, 195);
+
+}
+
+label{
+display: block;
+padding: spx 0px;
+    
+}
+
+input{
+    display: block;
+    margin: 10px 0px;
 
 }
